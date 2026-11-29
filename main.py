@@ -59,12 +59,12 @@ def i(t):
  return math.log(1+(N-z+.5)/(z+.5)) if N else 0
 W={'c':1,'n':2.5,'a':2,'t':.25}
 def b(o):
- s=0;A1=set(o['c'])|set(o['n'])|set(o['a'])|set(o['t']);N1=set(o['n'])|set(o['a'])
+ s=0;A1=set(o['c'])|set(o['n'])|set(o['a'])|set(o['t']);N1=set(o['n'])|set(o['a']);S1=sorted(A1)
  for t in T:
   if t in A1:u=t;h=1
   else:
    u=None
-   for v in sorted(A1):
+   for v in S1:
     if len(v)>2 and len(t)>2 and d(t,v) and p(t,v)>1:
      u=v;h=1 if v in N1 else .6;break
    if u is None:continue
